@@ -32,6 +32,7 @@ export default function SlideCard({ title, baseUrl, slug, recapQuizUrl }: SlideC
                     src={baseUrl + "pubembed" + finalProps}
                     width="960"
                     height="569"
+                    loading="lazy"
                     allowFullScreen={true}
                     onLoad={() => setLoaded(true)}
                 />
